@@ -1,0 +1,13 @@
+{
+  "name": "ogopogo-race-manual",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Ogopogo Extreme — 2027 Race Manual. Static single-page race manual, deployed as an Azure Static Web App.",
+  "scripts": {
+    "build": "node build.mjs",
+    "start": "npm run build && npx --yes serve -l 4173 ."
+  },
+  "devDependencies": {
+    "esbuild": "^0.24.0"
+  }
+}
